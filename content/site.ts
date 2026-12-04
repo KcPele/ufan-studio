@@ -4,9 +4,9 @@ export const site = {
   name: "Ufan Studio",
   shortName: "UFAN",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ufanstudio.com",
-  tagline: "Comics, illustration and animation, produced in Abuja for clients worldwide.",
+  tagline: "Stories, characters and ideas, brought to life through art.",
   description:
-    "Ufan Studio is a registered Nigerian production studio for comics and sequential art, animation, character design and visual development, working with publishers, NGOs and studios worldwide.",
+    "Abuja-based creative studio producing comics, illustration, character design, animation and storyboards for creators, publishers, organisations and studios worldwide.",
   email: "studio@ufanstudio.com",
   instagram: {
     handle: "@ufan_inc",

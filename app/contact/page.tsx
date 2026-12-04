@@ -8,7 +8,7 @@ import styles from "./contact.module.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "Contact",
-  description: `Start a project with ${site.name}. Email ${site.email}.`,
+  description: `Tell ${site.name} about your comic, illustration, animation or storyboard project. Email ${site.email}; we reply within two working days.`,
   path: "/contact",
 });
 
