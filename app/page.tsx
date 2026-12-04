@@ -36,7 +36,7 @@ export default function HomePage() {
       </Section>
 
       <Section>
-        <SectionHeading eyebrow="Selected work" title="Finished projects for real clients." />
+        <SectionHeading eyebrow="Selected work" title="Here are some of our clients project." />
         <StripGallery items={featuredWork} label="Featured case studies" />
         <p className={styles.more}>
           <TextLink href="/work">See every case study and the full gallery</TextLink>
