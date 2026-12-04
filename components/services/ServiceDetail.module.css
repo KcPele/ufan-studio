@@ -27,7 +27,16 @@
   gap: var(--space-6);
 }
 
+.image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
 .description {
+  display: grid;
+  gap: var(--space-4);
   font-size: var(--text-lg);
   line-height: var(--leading-snug);
 }
@@ -57,6 +66,10 @@
   border-radius: var(--radius);
 }
 
+.termsList {
+  display: contents;
+}
+
 .terms dt {
   font-size: var(--text-sm);
   color: var(--color-text-muted);
@@ -65,6 +78,12 @@
 .terms dd {
   margin: var(--space-1) 0 0;
   font-weight: 650;
+}
+
+.note {
+  grid-column: 1 / -1;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
 }
 
 @media (min-width: 900px) {

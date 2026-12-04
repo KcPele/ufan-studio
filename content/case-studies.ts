@@ -1,9 +1,9 @@
 // Case studies for the Work page and Home page cards.
 // To add a new case study: copy one object, give it a unique slug, fill in the
 // fields and list 6–10 images. It appears on /work (anchored at /work#<slug>) and on the Home cards automatically.
-// PLACEHOLDER: client names, numbers and outcomes are drafts until Ufan supplies copy.
+// Use progression(...) for a piece with sketch/inks/colour steps; viewers can step through them.
 
-import { archive, type Artwork } from "./images";
+import { art, progression, type Piece } from "./images";
 
 export type CaseStudy = {
   slug: string;
@@ -11,149 +11,192 @@ export type CaseStudy = {
   client: string;
   /** Short line for cards, e.g. "Educational comic". */
   category: string;
+  /** One sentence for the Home page card. */
+  summary: string;
   problem: string;
   produced: string;
+  /** Named parts of the project, e.g. one per client. */
+  parts?: { title: string; body: string }[];
   /** Scope in numbers, shown as a stat row. */
-  scope: { value: string; label: string }[];
-  images: Artwork[];
-  outcome: string;
+  scope?: { value: string; label: string }[];
+  images: Piece[];
+  outcome?: string;
 };
+
+const comicSteps = ["sketch", "inks", "colour"];
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: "civic-education-comic",
-    title: "A civic education comic for the Caribbean",
-    client: "Saint Lucia based consultancy",
+    slug: "climate-education-comic",
+    title: "A climate change education comic for the Caribbean",
+    client: "Soloricon, Saint Lucia, in partnership with Malfinis Film and Animation Studio",
     category: "Educational comic",
+    summary: "Helping young readers across the Caribbean understand climate change through illustrated storytelling.",
     problem:
-      "The client needed to explain public policy to young readers across the Caribbean in a format they would actually pick up, and they needed it delivered remotely to a fixed timeline.",
+      "How do you help young readers understand a problem as large as climate change? Soloricon, a consultancy based in Saint Lucia, needed an illustrated publication that could explain climate change to young readers across the Caribbean in a way that was engaging and easy to follow. Working with Malfinis Film and Animation Studio, the project required a complete comic production process, developed remotely and delivered within an agreed schedule.",
     produced:
-      "A full-colour educational comic: script breakdown, character designs drawn from local references, pencils, inks, colour and lettering, plus print and web files.",
+      "We worked through the project from script breakdown to finished pages, developing six characters from local references and carrying the artwork through pencils, inks, colour and lettering. The result was a 24-page full-colour comic, prepared for both print and digital distribution.",
     scope: [
-      { value: "24", label: "Pages" },
-      { value: "6", label: "Characters designed" },
+      { value: "24", label: "Pages produced" },
+      { value: "6", label: "Characters developed" },
       { value: "8", label: "Weeks" },
     ],
     images: [
-      archive(1, "Ink illustration from the civic education comic"),
-      archive(5, "Monochrome comic page study"),
-      archive(6, "Character study in ink"),
-      archive(8, "Sequential panels in black and white"),
-      archive(11, "Comic page with detailed line work"),
-      archive(14, "Ink drawing of a character in a setting"),
-      archive(15, "Comic page layout study"),
+      progression("climate/page-01", "A scientist at a microscope, with cells shown in close-up", comicSteps),
+      progression("climate/page-02", "Friends talking about a move to Coral Beach Haven", comicSteps),
+      progression("climate/page-03", "A man on the phone while driving, and a lab at work", comicSteps),
+      progression("climate/page-04", "Office and car scenes from the climate comic", comicSteps),
+      progression("climate/page-05", "A busy market street where friends meet", comicSteps),
+      progression("climate/page-06", "A family running from a storm", comicSteps),
+      progression("climate/page-07", "A doctor treating a patient in hospital", comicSteps),
+      progression("climate/page-08", "Patients rushed down a hospital corridor", comicSteps),
     ],
     outcome:
-      "Delivered on schedule and used in the client's outreach programme. The engagement led to further illustration work with the same team.",
+      "The completed comic was delivered on schedule and used in the client's outreach programme. The engagement also led to further illustration work with the same team.",
   },
   {
-    slug: "character-and-cover-art",
-    title: "Characters and covers for an independent series",
-    client: "Independent comic publisher",
-    category: "Character design and covers",
+    slug: "characters-and-covers",
+    title: "Characters and covers for independent creators",
+    client: "Zillion Indie Music Group, Sixfifteen Comics and K-ShiRe",
+    category: "Characters and covers",
+    summary: "Original characters and cover art for comic creators, a music group and a recording artist.",
     problem:
-      "An independent publisher preparing a crowdfunding launch needed a consistent cast and cover art strong enough to carry the campaign page.",
-    produced:
-      "Character turnarounds for the main cast, a colour style guide and a run of full-colour covers and promotional illustrations.",
+      "Independent creators need artwork that works hard from the first day. A cover has to catch attention in a crowded feed, and a character has to be recognisable wherever it appears. We develop characters and covers for independent comics, music and storytelling projects, built to carry a launch.",
+    produced: "Three clients, three different needs, one approach to character and cover design.",
+    parts: [
+      {
+        title: "Artwork for Zillion Indie Music Group",
+        body: "Music reaches people through what they see as much as what they hear. For Zillion Indie Music Group, we created character and cover artwork that gives the group a look of its own across releases and promotion.",
+      },
+      {
+        title: "Characters and covers for Sixfifteen Comics",
+        body: "Sixfifteen Comics is an independent comic imprint that takes its books to readers through crowdfunding. On a campaign page, the characters and covers do most of the introducing. We developed character turnarounds, a colour style guide and a run of full-colour covers that introduce the series clearly and look consistent from one piece to the next.",
+      },
+      {
+        title: "Character art and development for K-ShiRe",
+        body: "K-ShiRe is an independent recording artist whose music comes with its own visual world. We designed and developed the characters that live in it, so the covers, merchandise and promotion all share one recognisable look.",
+      },
+    ],
     scope: [
-      { value: "8", label: "Characters" },
-      { value: "5", label: "Covers" },
+      { value: "8", label: "Characters developed" },
+      { value: "5", label: "Covers produced" },
       { value: "4", label: "Weeks" },
     ],
     images: [
-      archive(2, "Full-colour character illustration"),
-      archive(3, "Character cover art"),
-      archive(4, "Comic cover illustration of a hero mid-action"),
-      archive(16, "Colour character design"),
-      archive(18, "Promotional character illustration"),
-      archive(20, "Cover artwork in full colour"),
-      archive(22, "Character portrait in colour"),
-      archive(33, "Colour key art"),
+      art("characters/zillion-cover", "Zillion Indie Music Group cover with the full cast at night"),
+      art("characters/cyrus", "Cyrus, a golden winged character for Zillion Indie Music Group"),
+      progression("characters/beast", "A molten rock creature with design details", comicSteps),
+      progression("characters/forest-spirit", "A stag-skulled forest spirit with head studies", ["inks", "colour"]),
+      progression("characters/drifter", "A headband-wearing fighter with expression studies", ["inks", "colour"]),
+      art("characters/wolf", "A wolf-masked character in a dark coat"),
+      art("characters/sixfifteen-hood", "Sixfifteen Comics cover of a hooded heroine casting pink light"),
+      art("characters/sixfifteen-wall", "Sixfifteen Comics cover of a masked hero bursting through a wall"),
+      progression("characters/kshire-wings", "A winged armoured figure for K-ShiRe", ["inks", "colour"]),
+      art("characters/kshire-lion", "K-ShiRe character in a rainbow coat before a lion spirit"),
     ],
-    outcome: "The campaign launched with the full cover set and the style guide is now used by the publisher's other artists.",
+    outcome:
+      "The Sixfifteen campaign launched with the completed cover collection. The character references and style guide also became useful production material for the other artists working on the series.",
   },
   {
-    slug: "visual-development-worlds",
+    slug: "fantasy-world-development",
     title: "Visual development for an original fantasy world",
-    client: "Animation studio partner",
+    client: "Independent author",
     category: "Visual development",
+    summary: "Setting down the places, atmosphere and colour of an indie author's fantasy world.",
     problem:
-      "A studio developing an original animated property needed its world defined before production: places, mood and colour that a larger team could build from.",
+      "An independent author had built a fantasy world on the page and needed to see it. The places, atmosphere and colour had to be set down in artwork the author could build on, and that readers and collaborators could picture straight away.",
     produced:
-      "Environment designs, key art and colour studies establishing the look of the world, delivered as a production-ready visual development pack.",
+      "We developed environment illustrations, key art and colour studies that define the visual identity of the world. The artwork is organised as a visual development pack that can guide any artist who works in this world later.",
     scope: [
-      { value: "12", label: "Environments" },
+      { value: "12", label: "Environments developed" },
       { value: "3", label: "Key art pieces" },
       { value: "6", label: "Weeks" },
     ],
     images: [
-      archive(26, "Kirin Castle fantasy environment"),
-      archive(7, "Atmospheric world study"),
-      archive(9, "Fantasy landscape illustration"),
-      archive(10, "Dark environment study"),
-      archive(12, "World-building illustration"),
-      archive(19, "Wide environment concept"),
-      archive(24, "Original fantasy world key art"),
-      archive(13, "Mood study for a fantasy location"),
+      progression("visual-dev/ruins", "A swordsman standing in storm-lit ruins", ["sketch", "colour"]),
+      progression("visual-dev/minotaur", "A chained minotaur in a canyon", ["values", "colour"]),
+      progression("visual-dev/dreamer", "A girl leaping from a dream of flowers", ["values", "colour"]),
+      progression("visual-dev/gate", "Warriors beneath a dragon gate", ["inks", "colour"]),
+      progression("visual-dev/stag", "A stag-headed figure in a snowy valley", ["values", "colour"]),
+      progression("visual-dev/airship", "A sky battle between a dragon and an airship", ["inks", "colour"]),
     ],
-    outcome: "The pack became the reference for the studio's pitch and pre-production, and Ufan was retained for further development.",
   },
   {
-    slug: "sports-action-comic",
-    title: "A sports comic, from inks to full colour",
-    client: "Sports media publisher",
-    category: "Sports comic",
+    slug: "fantasy-manga-comic",
+    title: "A fantasy comic in manga style",
+    client: "Original fantasy series",
+    category: "Manga",
+    summary: "Fantasy pages from inks to finished colour, built for readers who want fast, clear action.",
     problem:
-      "The publisher wanted big-moment sports stories told as comics, with action readable at phone size and a style that worked in both black and white and colour editions.",
+      "A fantasy comic depends on pages that move quickly, characters readers remember and action that stays clear. This project called for sequential artwork with a manga influence.",
     produced:
-      "Fully inked sequential pages, a full-colour edition of the same pages, and supporting character and action illustrations for promotion.",
-    scope: [
-      { value: "16", label: "Pages" },
-      { value: "2", label: "Editions, ink and colour" },
-      { value: "5", label: "Weeks" },
-    ],
+      "We produced the sequential artwork from inks through to colour, alongside supporting character illustrations. Each page was composed for readability, including on smaller screens.",
     images: [
-      archive(39, "Full-colour basketball comic page"),
-      archive(30, "Inked version of the basketball comic page"),
-      archive(37, "Olympic high jump comic illustration"),
-      archive(41, "Ink action illustration"),
-      archive(40, "Warrior character illustration in colour"),
-      archive(34, "Character design in colour"),
-      archive(36, "Hooded character design in colour"),
+      progression("manga/creature", "A many-eyed creature looming over a fallen fighter", ["inks", "colour"]),
+      art("manga/battle-page", "Full-colour battle page with a goblin army"),
+      art("manga/brute-sheet", "Character sheet for a hulking green brute"),
+      art("manga/heroine-sheet", "Turnaround of the young heroine"),
+      art("manga/night-page", "Full-colour page of a couple at night"),
+      art("manga/shadow-page", "Inked page of a shadow creature attacking"),
+      art("manga/rooftops-page", "Inked page of a figure crossing the rooftops"),
+      art("manga/chase-page", "Inked chase through a stone stairway"),
+      art("manga/flashback-page", "Inked page of a fighter's flashback"),
     ],
-    outcome: "Both editions were delivered together, and the colour pages were reused across the publisher's social channels.",
   },
 ];
 
 /** Gallery piece; `title` doubles as the name on the closed strip, so keep it short. */
-export type GalleryItem = Artwork & { title: string; caption: string };
+export type GalleryItem = Piece & { title: string; caption: string };
 
-const piece = (n: number, title: string, caption: string): GalleryItem => ({
-  ...archive(n, `${title}, ${caption.toLowerCase()} by Ufan Studio`),
+const piece = (path: string, title: string, caption: string): GalleryItem => ({
+  ...art(path, `${title}, ${caption.toLowerCase()} by Ufan Studio`),
+  title,
+  caption,
+});
+
+const process = (base: string, steps: string[], title: string, caption: string): GalleryItem => ({
+  ...progression(base, `${title}, ${caption.toLowerCase()} by Ufan Studio`, steps),
   title,
   caption,
 });
 
 /**
  * Additional work below the case studies, shown as expanding strips.
- * Each inner array is one row; keep rows to 5–7 pieces so the open panel stays large.
- * PLACEHOLDER: titles are working names until Ufan confirms them.
+ * Each inner array is one row; keep rows to about 5–10 pieces so the open panel stays large.
  */
 export const galleryRows: GalleryItem[][] = [
   [
-    piece(25, "Smoke", "Digital illustration"),
-    piece(38, "Black to the Future", "Cover art"),
-    piece(27, "Boukman", "Black Shots cover"),
-    piece(29, "Warriors", "Key art"),
-    piece(23, "The Elder", "Character design"),
-    piece(35, "Drifter", "Character illustration"),
+    piece("gallery/warband", "Warband", "Fantasy world key art"),
+    process("gallery/elders", ["inks", "colour"], "Elders", "Fantasy world key art"),
+    piece("gallery/sky-riders", "Sky riders", "Fantasy world key art"),
+    process("gallery/pair", ["inks", "colour"], "Villagers", "Character design"),
+    process("gallery/chief", ["inks", "colour"], "Chief", "Character design"),
+    process("gallery/hunter", ["inks", "colour"], "Hunter", "Character design"),
+    process("gallery/sisters", ["inks", "colour"], "Sisters", "Character design"),
+    piece("gallery/lion-mane", "Lion mane", "Character design"),
+    piece("gallery/scout", "Scout", "Character design"),
+    piece("gallery/ruko-ngwe", "Ruko N'gwe", "Character design"),
   ],
   [
-    piece(32, "Bloom", "Character design"),
-    piece(21, "Beast", "Creature design"),
-    piece(31, "Crew", "Character turnaround"),
-    piece(17, "Line-up", "Ink character sheet"),
-    piece(28, "Pursuit", "Sequential art"),
-    piece(42, "Machine", "Vehicle concept"),
+    piece("gallery/ensemble", "Ensemble", "Commissioned key art"),
+    process("gallery/blade", ["sketch", "inks"], "Blade", "Commissioned illustration"),
+    piece("gallery/leap", "Leap", "Commissioned illustration"),
+    process("gallery/ice-cream-truck", ["inks", "colour"], "Truck", "Prop design"),
+    process("gallery/dancer", ["inks", "colour"], "Dancer", "Character design"),
+    process("gallery/buzzer-beater", ["inks", "colour"], "Buzzer", "Sports comic illustration"),
+    piece("gallery/cast-lineup", "Line-up", "Character line-up"),
+    piece("gallery/rain-blade", "Rain", "Cover art"),
+  ],
+  [
+    piece("gallery/aze-and-bo", "Aze & Bo", "Comic cover"),
+    piece("gallery/black-to-the-future", "Black to the Future", "Cover art"),
+    piece("gallery/high-jump", "High jump", "Sports comic illustration"),
+    piece("gallery/shadow-tree", "Shadow", "Creature design"),
+    piece("gallery/crystal", "Crystal", "Character illustration"),
+    piece("gallery/ent", "Ent", "Creature design"),
+    piece("gallery/twin-monks", "Monks", "Character design"),
+    process("gallery/antlers", ["inks", "colour"], "Antlers", "Character design"),
+    piece("gallery/veiled", "Veiled", "Character sheet"),
+    piece("gallery/skyline", "Skyline", "Comic page"),
   ],
 ];

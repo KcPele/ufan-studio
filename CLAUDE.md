@@ -46,17 +46,20 @@ content/                ALL editable copy and data
   case-studies.ts       Case studies + gallery rows
   studio.ts             Home headline, trust strip stats, About story, team
   contact.ts            Form dropdown options
-  images.ts             Image helper + intrinsic dimensions, hero images
+  images.ts             art()/progression() helpers, hero, team photo, Work backdrop
+  image-sizes.ts        Generated image dimensions (do not edit)
 lib/mail.ts             SMTP transport (server-only)
 styles/tokens.css       Design tokens (colours, type, spacing)
-public/images/          ufan/ (hero PNGs), ufan-archive/ (portfolio webp)
+public/images/work/     All artwork (webp), grouped by project: hero/, climate/, characters/, visual-dev/, manga/, gallery/, services/, team/
+scripts/image-sizes.mjs Generates content/image-sizes.ts (`pnpm images`)
 ```
 
 ## Common edits
 
 - **Prices / turnaround:** `content/services.ts`.
 - **Add a case study:** copy an entry in `content/case-studies.ts`, unique `slug`, 6–10 images. It renders on `/work` (anchor `#slug`); the first four also appear as Home strips (strip name = `category`, image = first image).
-- **New image:** drop it in `public/images/`, then reference it with its real width/height (`archive(n, alt)` for archive files; add new archive dimensions to `archiveSizes`).
+- **New image:** save it as `.webp` under `public/images/work/<group>/`, run `pnpm images` to regenerate `content/image-sizes.ts`, then reference it with `art("group/name", alt)`.
+- **Sketch → inks → colour pieces:** name the files `<base>-sketch.webp`, `<base>-inks.webp`, `<base>-colour.webp` (or `-values`) and use `progression("group/base", alt, ["sketch", "inks", "colour"])`. StripGallery opens it on the final stage with arrows, stage buttons, arrow keys and swipe to step back through the process.
 - **Team photo:** put file in `public/images/team/`, set `photo` on the member in `content/studio.ts` (otherwise initials placeholder shows).
 - **Theme:** `styles/tokens.css`.
 - **Gallery pieces:** `galleryRows` in `content/case-studies.ts` (each inner array is one row; `title` is the strip name).
@@ -74,4 +77,4 @@ See `.env.example`. Contact form sends through the Brevo SMTP relay (`smtp-relay
 
 ## Content still to replace (marked `PLACEHOLDER` in `content/`)
 
-CAC registration number, street address, Instagram handle, founding year, trust-strip figures, all prices/turnarounds, case-study clients/numbers/outcomes, About story copy, team members and photos, real hero/case-study images, CAFCI logo (once permission confirmed).
+Emmanuel James's bio, street address (only "Abuja, FCT, Nigeria" is published), team portraits, CAFCI logo (once permission confirmed). Copy comes from "Ufan_Studio_Website_Copy_Final_v1"; images from the "UFan comic website" slide deck.

@@ -6,6 +6,10 @@
   background: var(--color-bg);
 }
 
+.clear {
+  background: transparent;
+}
+
 .surface {
   background: var(--color-surface);
 }

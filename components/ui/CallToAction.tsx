@@ -9,7 +9,7 @@ type Props = {
 
 export function CallToAction({
   title = "Have a project in mind?",
-  body = "Tell us what you are making, your timeline and your budget. We reply to every enquiry within two working days.",
+  body = "Tell us what you’re developing. Whether you have a complete script, an early concept or simply an idea you’d like to explore, we’d like to hear about it.",
 }: Props) {
   return (
     <section className={styles.cta} aria-labelledby="cta-title">

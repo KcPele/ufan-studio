@@ -21,7 +21,7 @@ export default function ContactPage() {
             as="h1"
             eyebrow="Contact"
             title="Start a project"
-            intro="Tell us about the project, the timeline and the budget. We reply to every enquiry within two working days."
+            intro="You don’t need to have everything figured out before getting in touch. A brief description, some references and an idea of your timeline are a good place to start. We review every enquiry and aim to respond within two working days."
           />
           <dl className={styles.details}>
             <div>

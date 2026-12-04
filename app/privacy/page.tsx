@@ -21,7 +21,7 @@ export default function PrivacyPage() {
       <div className={styles.prose}>
         <h2>Who we are</h2>
         <p>
-          This website is operated by {site.name}, a company registered in Nigeria with the Corporate Affairs Commission ({site.cacNumber}),
+          This website is operated by {site.name}, a company registered in Nigeria with the Corporate Affairs Commission (registration number {site.cacNumber}),
           at {formattedAddress}. You can reach us at <a href={`mailto:${site.email}`}>{site.email}</a>.
         </p>
 
