@@ -16,7 +16,7 @@ type PageSeo = {
  * The share image is app/opengraph-image.jpg (twitter-image.jpg); it is listed
  * explicitly because a page-level openGraph object drops the inherited one.
  */
-const shareImage = { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: `${site.name} key art` };
+const shareImage = { url: "/opengraph-image.jpg", width: 1200, height: 630, alt: `${site.name} artwork of an armoured hero in a lightning storm` };
 
 export function pageMetadata({ title, description, path }: PageSeo): Metadata {
   return {

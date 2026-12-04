@@ -13,7 +13,7 @@ import styles from "./work.module.css";
 export const metadata: Metadata = pageMetadata({
   title: "Work",
   description:
-    "Case studies in comics, character design, visual development and animation by Ufan Studio.",
+    "Case studies by Ufan Studio: a climate change education comic for the Caribbean, characters and covers for independent creators, fantasy world development and manga.",
   path: "/work",
 });
 

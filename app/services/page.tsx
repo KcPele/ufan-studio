@@ -9,7 +9,8 @@ import { pricingNotice, services } from "@/content/services";
 
 export const metadata: Metadata = pageMetadata({
   title: "Services",
-  description: "Comic production, animation, character design and visual development, and storyboards, with starting prices and turnaround times.",
+  description:
+    "Comics and sequential art, illustration and character design, animation and storyboards from Ufan Studio, with starting prices, turnaround times and what each service includes.",
   path: "/services",
 });
 

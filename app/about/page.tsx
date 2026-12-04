@@ -7,13 +7,14 @@ import { CallToAction } from "@/components/ui/CallToAction";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { teamPhoto } from "@/content/images";
+import { site } from "@/content/site";
 import { founderNote, studioStory, team } from "@/content/studio";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "Ufan Studio is a registered comic, illustration and animation studio in Abuja, Nigeria, and a member of CAFCI.",
+    `Ufan Studio is a registered Nigerian creative studio in Abuja (CAC ${site.cacNumber}), founded in ${site.founded} and a member of CAFCI. Meet the founders and team.`,
   path: "/about",
 });
 
