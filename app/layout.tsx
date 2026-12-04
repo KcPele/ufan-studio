@@ -59,13 +59,15 @@ const organizationSchema = {
   foundingDate: String(site.founded),
   address: {
     "@type": "PostalAddress",
-    streetAddress: site.address.street,
     addressLocality: site.address.city,
     addressRegion: site.address.region,
     addressCountry: "NG",
   },
   sameAs: [site.instagram.url],
-  founder: { "@type": "Person", name: "Ebenezer Akeju" },
+  founder: [
+    { "@type": "Person", name: "Ebenezer Akeju" },
+    { "@type": "Person", name: "Emmanuel James" },
+  ],
   knowsAbout: services.map((service) => service.title),
 };
 

@@ -3,7 +3,8 @@ import styles from "./Section.module.css";
 
 type Props = {
   children: React.ReactNode;
-  tone?: "default" | "surface" | "inverse";
+  /** "clear" has no background, for sections laid over an image. */
+  tone?: "default" | "surface" | "inverse" | "clear";
   narrow?: boolean;
   id?: string;
   /** Accessible name for the region. */

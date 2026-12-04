@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { StripGallery } from "@/components/ui/StripGallery";
 import styles from "./CaseStudyArticle.module.css";
 
-/** One case study, always in the same order: problem, produced, scope, images, outcome. */
+/** One case study, always in the same order: problem, produced, parts, scope, images, outcome. */
 export function CaseStudyArticle({ study, index }: { study: CaseStudy; index: number }) {
   return (
     <article id={study.slug} className={styles.article} aria-labelledby={`${study.slug}-title`}>
@@ -30,14 +30,27 @@ export function CaseStudyArticle({ study, index }: { study: CaseStudy; index: nu
           </div>
         </div>
 
-        <dl className={styles.scope}>
-          {study.scope.map((item) => (
-            <div key={item.label}>
-              <dt className={styles.scopeLabel}>{item.label}</dt>
-              <dd className={styles.scopeValue}>{item.value}</dd>
-            </div>
-          ))}
-        </dl>
+        {study.parts && (
+          <ul className={styles.parts}>
+            {study.parts.map((part) => (
+              <li key={part.title}>
+                <h3 className={styles.partTitle}>{part.title}</h3>
+                <p>{part.body}</p>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {study.scope && (
+          <dl className={styles.scope}>
+            {study.scope.map((item) => (
+              <div key={item.label}>
+                <dt className={styles.scopeLabel}>{item.label}</dt>
+                <dd className={styles.scopeValue}>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
 
         <StripGallery
           label={`${study.title}: images`}
@@ -49,10 +62,12 @@ export function CaseStudyArticle({ study, index }: { study: CaseStudy; index: nu
           }))}
         />
 
-        <div className={styles.outcome}>
-          <h3 className={styles.label}>Outcome</h3>
-          <p>{study.outcome}</p>
-        </div>
+        {study.outcome && (
+          <div className={styles.outcome}>
+            <h3 className={styles.label}>Outcome</h3>
+            <p>{study.outcome}</p>
+          </div>
+        )}
       </Container>
     </article>
   );

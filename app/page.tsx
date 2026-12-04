@@ -21,7 +21,7 @@ const featuredWork: StripItem[] = caseStudies.slice(0, 4).map((study) => ({
   ...study.images[0],
   title: study.title,
   label: study.category,
-  caption: study.client,
+  caption: study.summary,
   href: `/work#${study.slug}`,
   linkText: "View case study",
 }));

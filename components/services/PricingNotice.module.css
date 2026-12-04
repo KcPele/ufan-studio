@@ -1,0 +1,27 @@
+.notice {
+  display: grid;
+  gap: var(--space-2);
+  max-width: 52rem;
+  margin-block: var(--space-6) var(--space-7);
+  padding: var(--space-5);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.eyebrow {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.title {
+  font-size: var(--text-lg);
+}
+
+.body {
+  font-weight: 650;
+  line-height: var(--leading-body);
+}

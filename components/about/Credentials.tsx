@@ -7,7 +7,7 @@ export function Credentials() {
     <div className={styles.grid}>
       <div>
         <h2 className={styles.title}>Registration and memberships</h2>
-        <p className={styles.intro}>The details procurement teams usually ask for. Contact us for certificates or supplier forms.</p>
+        <p className={styles.intro}>Ufan Studio is a registered Nigerian creative production business and a member of CAFCI, the Caribbean animation and film cluster. Contact us for certificates or supplier forms.</p>
       </div>
       <dl className={styles.list}>
         <div>
