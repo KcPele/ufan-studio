@@ -46,7 +46,8 @@ content/                ALL editable copy and data
   case-studies.ts       Case studies + gallery rows
   studio.ts             Home headline, trust strip stats, About story, team
   contact.ts            Form dropdown options
-  images.ts             art()/progression() helpers, hero, team photo, Work backdrop
+  images.ts             art()/progression() helpers, Home covers, team photo, page backdrops
+  reviews.ts            Malfinis testimonial + Fiverr reviews (Home)
   image-sizes.ts        Generated image dimensions (do not edit)
 lib/mail.ts             SMTP transport (server-only)
 styles/tokens.css       Design tokens (colours, type, spacing)
@@ -61,6 +62,9 @@ scripts/image-sizes.mjs Generates content/image-sizes.ts (`pnpm images`)
 - **New image:** save it as `.webp` under `public/images/work/<group>/`, run `pnpm images` to regenerate `content/image-sizes.ts`, then reference it with `art("group/name", alt)`.
 - **Sketch → inks → colour pieces:** name the files `<base>-sketch.webp`, `<base>-inks.webp`, `<base>-colour.webp` (or `-values`) and use `progression("group/base", alt, ["sketch", "inks", "colour"])`. StripGallery opens it on the final stage with arrows, stage buttons, arrow keys and swipe to step back through the process.
 - **Team photo:** put file in `public/images/team/`, set `photo` on the member in `content/studio.ts` (otherwise initials placeholder shows).
+- **Home covers:** `heroImages` in `content/images.ts` (lead, then two below the headline). `FramedImage` shows them uncropped: own shape on phones, blurred sides on desktop.
+- **Translucent backdrops:** `backdrops` in `content/images.ts`, rendered with `components/ui/Backdrop` (wrap a `Section tone="clear"`). Only Home, Work, Services and About use one; keep other pages plain.
+- **Reviews:** `content/reviews.ts`, shown on Home by `components/home/Reviews`.
 - **Theme:** `styles/tokens.css`.
 - **Gallery pieces:** `galleryRows` in `content/case-studies.ts` (each inner array is one row; `title` is the strip name).
 

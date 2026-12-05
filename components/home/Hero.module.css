@@ -1,13 +1,4 @@
-.lead {
-  position: relative;
-  height: min(78svh, 56.25vw + 120px);
-  min-height: 320px;
-  background: var(--color-surface);
-}
-
-.cover {
-  object-fit: cover;
-}
+/* Phones: covers take their own shape (see FramedImage). Desktop: fixed heights, blurred sides. */
 
 .copy {
   display: grid;
@@ -44,11 +35,6 @@
   gap: var(--space-1);
 }
 
-.stripItem {
-  position: relative;
-  aspect-ratio: 3 / 2;
-  background: var(--color-surface);
-}
 
 @media (min-width: 800px) {
   .copy {
@@ -57,7 +43,17 @@
     padding-block: var(--space-8);
   }
 
+  .hero .lead {
+    aspect-ratio: auto;
+    height: min(82svh, 900px);
+  }
+
   .strip {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .hero .stripItem {
+    aspect-ratio: auto;
+    height: clamp(420px, 72vh, 780px);
   }
 }

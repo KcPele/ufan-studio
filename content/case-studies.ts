@@ -33,9 +33,9 @@ export const caseStudies: CaseStudy[] = [
     category: "Educational comic",
     summary: "Helping young readers across the Caribbean understand climate change through illustrated storytelling.",
     problem:
-      "How do you help young readers understand a problem as large as climate change? Soloricon, a consultancy based in Saint Lucia, needed an illustrated publication that could explain climate change to young readers across the Caribbean in a way that was engaging and easy to follow. Working with Malfinis Film and Animation Studio, the project required a complete comic production process, developed remotely and delivered within an agreed schedule.",
+      "How do you help young readers understand a problem as large as climate change? Soloricon, a Saint Lucia consultancy, needed an illustrated publication that explained climate change to young Caribbean readers in an engaging, easy-to-follow way. With Malfinis Film and Animation Studio, the project needed a complete comic production process, developed remotely and delivered on an agreed schedule.",
     produced:
-      "We worked through the project from script breakdown to finished pages, developing six characters from local references and carrying the artwork through pencils, inks, colour and lettering. The result was a 24-page full-colour comic, prepared for both print and digital distribution.",
+      "We took the project from script breakdown to finished pages, developing six characters from local references and carrying the artwork through pencils, inks, colour and lettering. The result was a 24-page full-colour comic for print and digital distribution.",
     scope: [
       { value: "24", label: "Pages produced" },
       { value: "6", label: "Characters developed" },
@@ -52,7 +52,7 @@ export const caseStudies: CaseStudy[] = [
       progression("climate/page-08", "Patients rushed down a hospital corridor", comicSteps),
     ],
     outcome:
-      "The completed comic was delivered on schedule and used in the client's outreach programme. The engagement also led to further illustration work with the same team.",
+      "The comic was delivered on schedule, used in the client's outreach programme, and led to further illustration work with the same team.",
   },
   {
     slug: "characters-and-covers",
@@ -61,7 +61,7 @@ export const caseStudies: CaseStudy[] = [
     category: "Characters and covers",
     summary: "Original characters and cover art for comic creators, a music group and a recording artist.",
     problem:
-      "Independent creators need artwork that works hard from the first day. A cover has to catch attention in a crowded feed, and a character has to be recognisable wherever it appears. We develop characters and covers for independent comics, music and storytelling projects, built to carry a launch.",
+      "Independent creators need artwork that works hard from day one. A cover has to catch attention in a crowded feed, and a character has to be recognisable wherever it appears. We develop characters and covers for independent comics, music and storytelling projects, built to carry a launch.",
     produced: "Three clients, three different needs, one approach to character and cover design.",
     parts: [
       {
@@ -70,7 +70,7 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         title: "Characters and covers for Sixfifteen Comics",
-        body: "Sixfifteen Comics is an independent comic imprint that takes its books to readers through crowdfunding. On a campaign page, the characters and covers do most of the introducing. We developed character turnarounds, a colour style guide and a run of full-colour covers that introduce the series clearly and look consistent from one piece to the next.",
+        body: "Sixfifteen Comics is an independent imprint that reaches readers through crowdfunding, where the characters and covers do most of the introducing. We developed character turnarounds, a colour style guide and a run of full-colour covers that introduce the series clearly and consistently.",
       },
       {
         title: "Character art and development for K-ShiRe",
@@ -95,7 +95,7 @@ export const caseStudies: CaseStudy[] = [
       art("characters/kshire-lion", "K-ShiRe character in a rainbow coat before a lion spirit"),
     ],
     outcome:
-      "The Sixfifteen campaign launched with the completed cover collection. The character references and style guide also became useful production material for the other artists working on the series.",
+      "The Sixfifteen campaign launched with the completed cover collection, and the character references and style guide became production material for the series' other artists.",
   },
   {
     slug: "fantasy-world-development",
@@ -104,9 +104,9 @@ export const caseStudies: CaseStudy[] = [
     category: "Visual development",
     summary: "Setting down the places, atmosphere and colour of an indie author's fantasy world.",
     problem:
-      "An independent author had built a fantasy world on the page and needed to see it. The places, atmosphere and colour had to be set down in artwork the author could build on, and that readers and collaborators could picture straight away.",
+      "An independent author had built a fantasy world on the page and needed to see it: places, atmosphere and colour set down in artwork the author could build on and readers could picture straight away.",
     produced:
-      "We developed environment illustrations, key art and colour studies that define the visual identity of the world. The artwork is organised as a visual development pack that can guide any artist who works in this world later.",
+      "We developed environment illustrations, key art and colour studies that define the world's visual identity, organised as a visual development pack to guide any artist who works in it later.",
     scope: [
       { value: "12", label: "Environments developed" },
       { value: "3", label: "Key art pieces" },

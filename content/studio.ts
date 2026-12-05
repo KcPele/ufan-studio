@@ -14,15 +14,15 @@ export const homeHeadline = {
 };
 
 export const studioStory = [
-  "Ufan Studio is an Abuja-based creative production studio working across comics, illustration, animation and visual development. We work with independent creators, publishers, organisations and production studios to develop and produce artwork for stories, publications, campaigns and original creative properties.",
+  "Ufan Studio is an Abuja-based creative production studio working across comics, illustration, animation and visual development, producing artwork for independent creators, publishers, organisations and production studios.",
   "Ufan began with a shared interest in comics, animation and the possibilities of telling African stories through visual art. Co-founded by Ebenezer Akeju and Emmanuel James in 2019, the studio was built around a desire to develop original characters, explore different worlds and produce work that could stand alongside the best in the industry.",
   "As our experience grew, so did the kind of projects we took on. Today, our work extends from comic books and graphic novels to commercial illustration, character development, storyboarding and animation. We’ve worked with clients and creative partners across Nigeria, the Caribbean, the United Kingdom, Europe and North America.",
-  "Our projects have included educational publications, original comic properties, promotional artwork, character development and visual production for animation. Some clients arrive with a finished script and a clear visual reference. Others need help developing the idea before production can begin. We work with both.",
+  "Our projects include educational publications, original comic properties, promotional artwork and visual production for animation. Some clients arrive with a finished script and clear references; others need help developing the idea first. We work with both.",
 ];
 
 export const founderNote = {
   heading: "Founder background",
-  body: "Ebenezer Akeju leads Ufan Studio’s business and creative direction, overseeing client relationships, project development and production. With a background in Mechanical Engineering and experience in Nigeria’s electricity regulatory sector, he brings an additional perspective to the way the studio approaches planning, communication and project delivery.",
+  body: "Ebenezer Akeju leads Ufan Studio’s business and creative direction, overseeing client relationships, project development and production. His background in Mechanical Engineering and Nigeria’s electricity regulatory sector shapes how the studio plans, communicates and delivers.",
 };
 
 export type TeamMember = {
@@ -48,7 +48,7 @@ export const team: TeamMember[] = [
   {
     name: "Samuel",
     role: "Penciller",
-    bio: "Samuel builds the page before anything else touches it. His pencils set the composition, the pacing and the action, and every artist after him works from that foundation.",
+    bio: "Samuel builds the page first. His pencils set the composition, pacing and action that every artist after him works from.",
   },
   {
     name: "David Pam",
@@ -63,7 +63,7 @@ export const team: TeamMember[] = [
   {
     name: "Ezekiel",
     role: "Colourist",
-    bio: "Ezekiel colours our pages and develops the palettes that give each book its atmosphere. On a long project, his colour choices keep every page looking like part of the same story.",
+    bio: "Ezekiel colours our pages and develops the palettes that give each book its atmosphere, keeping every page of a long project part of the same story.",
   },
   {
     name: "Emerald",

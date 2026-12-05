@@ -91,6 +91,7 @@ export const imageSizes: Record<string, [number, number]> = {
   "/images/work/manga/night-page.webp": [1281, 1800],
   "/images/work/manga/rooftops-page.webp": [1182, 1800],
   "/images/work/manga/shadow-page.webp": [1273, 1800],
+  "/images/work/reviews/malfinis-logo.webp": [400, 356],
   "/images/work/services/animation.webp": [1800, 1286],
   "/images/work/services/character-design.webp": [1800, 1286],
   "/images/work/services/comics.webp": [1800, 1286],

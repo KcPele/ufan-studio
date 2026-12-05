@@ -38,14 +38,20 @@ export function progression(base: string, alt: string, steps: string[]): Piece {
   return { ...stages[stages.length - 1], alt, stages };
 }
 
+/** Home page covers: the lead image, then the two shown beneath the headline. */
 export const heroImages: Artwork[] = [
-  art("hero/storm", "An armoured hero standing in a lightning storm, by Ufan Studio"),
-  art("hero/clash", "Two characters clashing in a burst of light"),
-  art("hero/wings", "A winged figure with character head studies"),
+  art("gallery/aze-and-bo", "Aze & Bo comic cover by Ufan Studio"),
+  art("characters/sixfifteen-hood", "A hooded heroine casting pink light, cover art for Sixfifteen Comics"),
+  art("gallery/high-jump", "An athlete clearing the high jump bar, from a sports comic"),
 ];
 
 /** Group photo on the About page. */
 export const teamPhoto = art("team/ufan-team", "The Ufan Studio team together outside");
 
-/** Backdrop behind the Work page introduction. */
-export const workBackdrop = art("manga/creature-colour", "");
+/** Translucent artwork behind the introduction on these pages (other pages stay plain). */
+export const backdrops = {
+  home: art("hero/storm", ""),
+  work: art("manga/creature-colour", ""),
+  services: art("hero/clash", ""),
+  about: art("hero/wings", ""),
+};
