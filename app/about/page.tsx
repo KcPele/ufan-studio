@@ -4,37 +4,39 @@ import { pageMetadata } from "@/lib/seo";
 import { Credentials } from "@/components/about/Credentials";
 import { TeamGrid } from "@/components/about/TeamGrid";
 import { CallToAction } from "@/components/ui/CallToAction";
+import { Backdrop } from "@/components/ui/Backdrop";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { teamPhoto } from "@/content/images";
+import { backdrops, teamPhoto } from "@/content/images";
 import { site } from "@/content/site";
 import { founderNote, studioStory, team } from "@/content/studio";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = pageMetadata({
   title: "About",
-  description:
-    `Ufan Studio is a registered Nigerian creative studio in Abuja (CAC ${site.cacNumber}), founded in ${site.founded} and a member of CAFCI. Meet the founders and team.`,
+  description: `Ufan Studio is a registered Nigerian creative studio in Abuja (CAC ${site.cacNumber}), founded in ${site.founded} and a member of CAFCI. Meet the founders and team.`,
   path: "/about",
 });
 
 export default function AboutPage() {
   return (
     <>
-      <Section>
-        <div className={styles.intro}>
-          <SectionHeading
-            as="h1"
-            eyebrow="About"
-            title="A production studio for drawn stories."
-          />
-          <div className={styles.story}>
-            {studioStory.map((paragraph) => (
-              <p key={paragraph.slice(0, 32)}>{paragraph}</p>
-            ))}
+      <Backdrop image={backdrops.about} preload>
+        <Section tone="clear">
+          <div className={styles.intro}>
+            <SectionHeading
+              as="h1"
+              eyebrow="About"
+              title="A production studio for drawn stories."
+            />
+            <div className={styles.story}>
+              {studioStory.map((paragraph) => (
+                <p key={paragraph.slice(0, 32)}>{paragraph}</p>
+              ))}
+            </div>
           </div>
-        </div>
-      </Section>
+        </Section>
+      </Backdrop>
 
       <Section tone="surface">
         <div className={styles.founder}>

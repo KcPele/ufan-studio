@@ -34,10 +34,10 @@ export const services: Service[] = [
     slug: "comic-production",
     title: "Comics and Sequential Art",
     summary:
-      "From individual comic pages to complete graphic novels, we develop illustrated stories with attention to character, composition, pacing and detail. We can work from your existing script or help develop the visual direction from the beginning.",
+      "From single comic pages to complete graphic novels, we develop illustrated stories with attention to character, composition, pacing and detail, working from your script or shaping the visual direction from the start.",
     description: [
       "A good comic takes more than good individual drawings. Every page has to work with the next. Characters need to remain consistent, scenes need to read clearly and the artwork needs to carry the story from beginning to end.",
-      "We handle comic production across the different stages of development, working with independent creators, publishers and organisations to produce comic books, graphic novels, educational comics and other sequential artwork. Bring us an existing script or a project that needs further visual development, and we’ll establish a direction for the artwork.",
+      "We handle every stage of comic production for independent creators, publishers and organisations: comic books, graphic novels, educational comics and other sequential artwork. Bring us a finished script or a project that needs more visual development, and we’ll set a direction for the artwork.",
     ],
     deliverables: [
       "Comic page layouts and thumbnails",
@@ -58,10 +58,10 @@ export const services: Service[] = [
     slug: "animation",
     title: "Animation",
     summary:
-      "We develop storyboards and animation for projects that need movement, timing and visual storytelling. From explainers and awareness campaigns to narrative productions, we help shape ideas into sequences that communicate clearly.",
+      "Storyboards and animation for projects that need movement, timing and visual storytelling, from explainers and awareness campaigns to narrative productions.",
     description: [
       "Some stories and ideas are better communicated through movement and sequence. Animation brings them together, whether you’re introducing a product, communicating an important message or developing an original story.",
-      "We work across 2D and 3D animation for explainers, awareness campaigns, product films and narrative projects. From the visual direction and asset preparation to animation and final compositing, we approach each project according to its audience, style and delivery requirements.",
+      "We work in 2D and 3D for explainers, awareness campaigns, product films and narrative projects, from visual direction and assets to animation and final compositing, shaped to each project’s audience, style and delivery needs.",
     ],
     deliverables: [
       "2D and 3D animation",
@@ -82,9 +82,9 @@ export const services: Service[] = [
     slug: "character-design",
     title: "Illustration, Character Design and Visual Development",
     summary:
-      "Characters, environments, covers, concept art and promotional illustrations. We create artwork that gives your ideas a recognisable visual identity and can be used across publications, campaigns and creative productions.",
+      "Characters, environments, covers, concept art and promotional illustrations that give your ideas a recognisable visual identity across publications, campaigns and productions.",
     description: [
-      "Whether you’re developing a new character, building a fictional world, creating a book cover or producing illustrations for a campaign, the visual direction matters. We develop original artwork for publishing, entertainment, advertising and creative production, from single illustrations and character concepts to larger collections of artwork and visual references.",
+      "Whether you’re developing a new character, building a fictional world, creating a book cover or producing illustrations for a campaign, the visual direction matters. We create original artwork for publishing, entertainment and advertising, from single illustrations and character concepts to larger collections and visual references.",
       "For projects that need a consistent visual language, we develop character sheets, environments, props and style guides that carry the same direction across multiple artists, pages or production stages.",
     ],
     deliverables: [
@@ -109,7 +109,7 @@ export const services: Service[] = [
     summary: "Illustrated sequences that show directors, clients and production teams how a project flows before production begins.",
     description: [
       "A script describes what happens. A storyboard gives everyone a clearer picture of how it happens.",
-      "We translate scripts and creative briefs into illustrated sequences that help directors, clients and production teams understand the flow of a project before animation, filming or other production. From shot composition and camera direction to character movement and scene progression, we develop boards that communicate the intended sequence.",
+      "We turn scripts and briefs into illustrated sequences that show directors, clients and production teams how a project flows before animation or filming, covering shot composition, camera direction, character movement and scene progression.",
     ],
     deliverables: [
       "Script breakdown and shot planning",

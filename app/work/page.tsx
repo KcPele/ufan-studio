@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { pageMetadata } from "@/lib/seo";
 import { CaseStudyArticle } from "@/components/work/CaseStudyArticle";
 import { StripGallery } from "@/components/ui/StripGallery";
 import { CallToAction } from "@/components/ui/CallToAction";
+import { Backdrop } from "@/components/ui/Backdrop";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { caseStudies, galleryRows } from "@/content/case-studies";
-import { workBackdrop } from "@/content/images";
+import { backdrops } from "@/content/images";
 import styles from "./work.module.css";
 
 export const metadata: Metadata = pageMetadata({
@@ -20,21 +20,13 @@ export const metadata: Metadata = pageMetadata({
 export default function WorkPage() {
   return (
     <>
-      <div className={styles.intro}>
-        <Image
-          src={workBackdrop.src}
-          alt=""
-          fill
-          preload
-          sizes="100vw"
-          className={styles.backdrop}
-        />
+      <Backdrop image={backdrops.work} preload>
         <Section tone="clear">
           <SectionHeading
             as="h1"
             eyebrow="Work"
             title="Case studies"
-            intro="A selection of projects we’ve had the opportunity to work on, across comics, illustration, character development and visual storytelling. Each project has its own brief, creative direction and production process."
+            intro="A selection of projects across comics, illustration, character development and visual storytelling, each with its own brief, creative direction and production process."
           />
           <nav aria-label="Case studies">
             <ol className={styles.toc}>
@@ -46,7 +38,7 @@ export default function WorkPage() {
             </ol>
           </nav>
         </Section>
-      </div>
+      </Backdrop>
 
       {caseStudies.map((study, index) => (
         <CaseStudyArticle key={study.slug} study={study} index={index} />
