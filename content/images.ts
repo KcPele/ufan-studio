@@ -48,9 +48,11 @@ export const heroImages: Artwork[] = [
 /** Group photo on the About page. */
 export const teamPhoto = art("team/ufan-team", "The Ufan Studio team together outside");
 
+/** Home page: two full-screen backgrounds that stay still while the page scrolls; the second takes over halfway down. */
+export const homeBackgrounds = [art("hero/storm", ""), art("hero/clash", "")];
+
 /** Translucent artwork behind the introduction on these pages (other pages stay plain). */
 export const backdrops = {
-  home: art("hero/storm", ""),
   work: art("manga/creature-colour", ""),
   services: art("hero/clash", ""),
   about: art("hero/wings", ""),
