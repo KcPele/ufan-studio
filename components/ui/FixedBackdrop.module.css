@@ -1,0 +1,27 @@
+/*
+ * clip-path limits the fixed layer to this block, so the image stays put on
+ * screen but is only revealed while the block is in view. Unlike
+ * background-attachment: fixed, this also works on iOS Safari.
+ */
+.block {
+  position: relative;
+  isolation: isolate;
+  clip-path: inset(0);
+}
+
+.layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+.layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-scrim);
+}
+
+.image {
+  object-fit: cover;
+}

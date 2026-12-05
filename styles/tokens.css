@@ -23,6 +23,7 @@
   --color-focus: var(--color-accent);
   --color-placeholder: #222220;
   --color-overlay: rgb(0 0 0 / 0.72);
+  --color-scrim: rgb(0 0 0 / 0.8);
   --color-chip-bg: #f4f2ec;
   --color-chip-text: #0a0a0a;
 
