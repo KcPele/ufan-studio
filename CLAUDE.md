@@ -4,7 +4,7 @@ Marketing site for Ufan Studio (comics, illustration, animation; Abuja, Nigeria)
 
 ## Rules
 
-- Never say "co-authored by Claude Code" (or add any Claude co-author line) in commit messages.
+- Never add "Generated with Claude Code", "co-authored by Claude Code" or any Claude/AI attribution line to commit messages, PR titles or PR descriptions.
 - **No hardcoded colours.** Raw colour values live only in `styles/tokens.css`. Everywhere else use `var(--color-…)`. Same for spacing and type scale where a token exists. Re-theming = editing tokens only.
 - **Content lives in `content/`, not in components.** Copy, prices, case studies, team, contact details are data. Components render props.
 - **One component per file**, with a co-located `*.module.css`. No global class soup; `app/globals.css` is reset + base only.
