@@ -36,12 +36,12 @@ export type TeamMember = {
 export const team: TeamMember[] = [
   {
     name: "Ebenezer Akeju",
-    role: "Co-founder and Creative Director",
+    role: "Co-founder/Creative Director",
     bio: "Leads the studio’s business and creative direction, from client relationships to project development and production.",
   },
   {
     name: "Emmanuel J. Okanya",
-    role: "Co-founder and Art Director",
+    role: "Co-founder/Art Director",
     bio: "A filmmaker and visual storyteller, Emmanuel leads the Art Department, turning clients’ visions into compelling visuals with a story-driven approach that bridges script and screen.",
   },
   {
