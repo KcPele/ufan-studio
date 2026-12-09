@@ -15,7 +15,7 @@ export const homeHeadline = {
 
 export const studioStory = [
   "Ufan Studio is an Abuja-based creative production studio working across comics, illustration, animation and visual development, producing artwork for independent creators, publishers, organisations and production studios.",
-  "Ufan began with a shared interest in comics, animation and the possibilities of telling African stories through visual art. Co-founded by Ebenezer Akeju and Emmanuel James in 2019, the studio was built around a desire to develop original characters, explore different worlds and produce work that could stand alongside the best in the industry.",
+  "Ufan began with a shared interest in comics, animation and the possibilities of telling African stories through visual art. Co-founded by Ebenezer Akeju and Emmanuel J. Okanya in 2019, the studio was built around a desire to develop original characters, explore different worlds and produce work that could stand alongside the best in the industry.",
   "As our experience grew, so did the kind of projects we took on. Today, our work extends from comic books and graphic novels to commercial illustration, character development, storyboarding and animation. We’ve worked with clients and creative partners across Nigeria, the Caribbean, the United Kingdom, Europe and North America.",
   "Our projects include educational publications, original comic properties, promotional artwork and visual production for animation. Some clients arrive with a finished script and clear references; others need help developing the idea first. We work with both.",
 ];
@@ -36,14 +36,13 @@ export type TeamMember = {
 export const team: TeamMember[] = [
   {
     name: "Ebenezer Akeju",
-    role: "Co-founder and CEO",
+    role: "Co-founder and Creative Director",
     bio: "Leads the studio’s business and creative direction, from client relationships to project development and production.",
   },
   {
-    name: "Emmanuel James",
+    name: "Emmanuel J. Okanya",
     role: "Co-founder and Art Director",
-    // PLACEHOLDER: bio to come from Emmanuel.
-    bio: "Sets the visual direction for the studio’s comics and character work.",
+    bio: "A filmmaker and visual storyteller, Emmanuel leads the Art Department, turning clients’ visions into compelling visuals with a story-driven approach that bridges script and screen.",
   },
   {
     name: "Samuel",

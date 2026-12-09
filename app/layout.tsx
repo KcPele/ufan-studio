@@ -71,7 +71,7 @@ const organizationSchema = {
   sameAs: [site.instagram.url],
   founder: [
     { "@type": "Person", name: "Ebenezer Akeju" },
-    { "@type": "Person", name: "Emmanuel James" },
+    { "@type": "Person", name: "Emmanuel J. Okanya" },
   ],
   knowsAbout: services.map((service) => service.title),
 };

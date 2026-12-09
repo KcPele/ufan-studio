@@ -81,4 +81,4 @@ See `.env.example`. Contact form sends through the Brevo SMTP relay (`smtp-relay
 
 ## Content still to replace (marked `PLACEHOLDER` in `content/`)
 
-Emmanuel James's bio, street address (only "Abuja, FCT, Nigeria" is published), team portraits, CAFCI logo (once permission confirmed). Copy comes from "Ufan_Studio_Website_Copy_Final_v1"; images from the "UFan comic website" slide deck.
+Street address (only "Abuja, FCT, Nigeria" is published), team portraits, CAFCI logo (once permission confirmed). Copy comes from "Ufan_Studio_Website_Copy_Final_v1"; images from the "UFan comic website" slide deck.
